@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+  <!-- HEADER -->
+  <div class="chat-header">
+    <img src="https://i.imgur.com/8Km9tLL.png" class="avatar">
+    <div>
+      <h4>Alex</h4>
+      <span class="status">Online</span>
+    </div>
+  </div>
+
+  <!-- MESSAGES -->
+  <div class="chat-body" id="chatBody">
+    <div class="message received">
+      <p>Hello 👋</p>
+      <span>10:30 AM</span>
+    </div>
+
+    <div class="message sent">
+      <p>Hi! How are you?</p>
+      <span>10:31 AM</span>
+    </div>
+  </div>
+
+  <!-- INPUT -->
+  <div class="chat-input">
+    <input type="text" id="msgInput" placeholder="Type a message...">
+    <button onclick="sendMessage()">
+      <i class="fas fa-paper-plane"></i>
+    </button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
